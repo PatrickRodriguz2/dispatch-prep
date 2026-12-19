@@ -36,7 +36,7 @@
 
   <p class="eyebrow">Flight Dispatcher Exam Prep · iPhone, iPad and Mac</p>
   <h1>Privacy Policy</h1>
-  <p class="lede">Dispatch Prep does not collect any personal information. There is no account and no advertising. From version 1.3.4 the app sends anonymous usage statistics (which features are used, never your answers) unless you switch them off in the Library. Apart from that, the only network traffic is Apple's: if you leave iCloud sync on, your own iCloud account carrying your progress between your devices, and the App Store handling the optional Full Access purchase.</p>
+  <p class="lede">Dispatch Prep does not collect any personal information. There is no account and no advertising. From version 1.3.4 the app sends anonymous usage statistics (which features are used and, from version 1.3.12, for the first 25 answers you give while statistics are on, which question and whether it was right) unless you switch them off in the Library. Apart from that, the only network traffic is Apple's: if you leave iCloud sync on, your own iCloud account carrying your progress between your devices, and the App Store handling the optional Full Access purchase.</p>
 
   <hr>
 
@@ -44,8 +44,8 @@
   <p>No personal information. Dispatch Prep does not ask for your name, email address or any other personal detail, and it contains no advertising, no tracking technologies and no third-party SDKs.</p>
 
   <h2>Anonymous usage statistics</h2>
-  <p>To see which parts of the app are used and where people stop, version 1.3.4 and later send a small number of anonymous events to TelemetryDeck, a privacy-focused analytics service that stores its data in the European Union. An event is a short label such as "mock exam finished" or "Full Access screen shown", together with the app version, the kind of device (iPhone, iPad or Mac), the exam region chosen, the language setting, whether Full Access is unlocked or was just bought, and for a finished session a score band (for example 60 to 79%). From version 1.3.7 an event also carries the device model (for example iPhone17,1), the operating system and its version, and for purchase events whether the App Store was the live store or a test environment.</p>
-  <p>Events never contain your name, email address, Apple Account, questions, answers or exact scores. Each install is counted with a random identifier created on the device; it is hashed before it leaves the device, is not linked to you or your Apple Account, and is not used to track you across other apps or websites. TelemetryDeck does not store IP addresses.</p>
+  <p>To see which parts of the app are used and where people stop, version 1.3.4 and later send a small number of anonymous events to TelemetryDeck, a privacy-focused analytics service that stores its data in the European Union. An event is a short label such as "mock exam finished" or "Full Access screen shown", together with the app version, the kind of device (iPhone, iPad or Mac), the exam region chosen, the language setting, whether Full Access is unlocked or was just bought, and for a finished session a score band (for example 60 to 79%). From version 1.3.7 an event also carries the device model (for example iPhone17,1), the operating system and its version, and for purchase events whether the App Store was the live store or a test environment. From version 1.3.12 the other usage events carry that store field too. The first 25 answers you give while statistics are on each send the identifier of the question (for example "law-comm-01"), whether the answer was right, whether it came in practice, a trainer or a mock exam, and whether it was in your first session. An install that already had study history when it updated to 1.3.12 sends none of these.</p>
+  <p>Events never contain your name, email address, Apple Account, the text of questions, the option you chose, or a session's exact score. Beyond a score band, the only result sent is right or wrong for each of those first 25 answers. Each install is counted with a random identifier created on the device; it is hashed before it leaves the device, is not linked to you or your Apple Account, and is not used to track you across other apps or websites. TelemetryDeck does not store IP addresses.</p>
   <p>You can turn this off at any time in Library &rsaquo; Privacy &rsaquo; "Share anonymous usage statistics". Once it is off, the app records and sends no further events.</p>
 
   <h2>What the app stores, and where</h2>
@@ -81,7 +81,7 @@
 
   <footer>
     <p>On the web: <a href="https://aviationwrittenexam.com/exams/dispatch/?utm_source=github-pages&amp;utm_campaign=support-dispatch">Flight dispatcher exam guide and practice questions</a></p>
-    <p>Effective 27 September 2026, updated 4 October 2026 (iCloud sync and offer codes) 9 November 2026 (anonymous usage statistics) and 18 November 2026 (device model and system version in the statistics) · Dispatch Prep is an independent study aid. It is not affiliated with, endorsed by, or a publication of Transport Canada; the examination name is referenced solely to identify the exam the app prepares candidates for.</p>
+    <p>Effective 27 September 2026, updated 4 October 2026 (iCloud sync and offer codes) 9 November 2026 (anonymous usage statistics) 18 November 2026 (device model and system version in the statistics) and 19 December 2026 (question identifier and right or wrong for the first 25 answers) · Dispatch Prep is an independent study aid. It is not affiliated with, endorsed by, or a publication of Transport Canada; the examination name is referenced solely to identify the exam the app prepares candidates for.</p>
   </footer>
 
 </main>
